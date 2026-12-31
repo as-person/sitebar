@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://bar48.ge/images/bar.jpg">
 <link rel="preload" href="/assets/fonts/fira-sans-extra-condensed-latin-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=4ae0344a">
-<link rel="stylesheet" href="/assets/css/site.css?v=0eba7af9">
+<link rel="stylesheet" href="/assets/css/site.css?v=96229f9f">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WJXPF8V3XT"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -52,12 +52,17 @@
 <div class="page-head wrap">
   <h1 data-i18n="drinks">Drinks</h1>
   <p class="status" data-status data-open="false">00:30 – 06:00</p>
+  <p class="service" data-i18n="serviceCharge">10% service charge</p>
 </div>
 <nav class="chips" aria-label="Sections"><div class="wrap">
 <a href="#beer1" data-i18n="beer1">Beer</a>
 <a href="#shots" data-i18n="shots">Shots</a>
 <a href="#smoothies" data-i18n="smoothies">Alcohol Smoothies</a>
+<a href="#nonalcohol" data-i18n="nonalcohol">Non-alcoholic Cocktails</a>
+<a href="#beercocktails" data-i18n="beercocktails">Beer Cocktails</a>
 <a href="#cocktails" data-i18n="cocktails">Alcohol Cocktails</a>
+<a href="#wintershots" data-i18n="wintershots">Winter Shots</a>
+<a href="#wintercocktails" data-i18n="wintercocktails">Winter Cocktails</a>
 </div></nav>
 <section class="menu-section" id="beer1" aria-labelledby="h-beer1">
   <div class="wrap">
@@ -70,59 +75,105 @@
   <div class="wrap">
     <h2 id="h-shots" data-i18n="shots">Shots</h2>
     <ul class="items">
-<li class="item" data-i18n-item="tequilaboom"><img src="/images/Tequila-boom.webp" alt="Tequila boom (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Tequila boom (40 ml)</h3><span class="item-price">10 ₾</span></div><p class="item-desc">Tequila, Sprite</p></div></li>
-<li class="item" data-i18n-item="boyarasky"><img src="/images/Boyarasky.webp" alt="Boyarasky (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Boyarasky (40 ml)</h3><span class="item-price">13 ₾</span></div><p class="item-desc">Grenadine syrup, vodka, tabasco</p></div></li>
-<li class="item" data-i18n-item="valentinka"><img src="/images/Valentinka.webp" alt="Valentinka (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Valentinka (40 ml)</h3><span class="item-price">13 ₾</span></div><p class="item-desc">Author’s shot</p></div></li>
+<li class="item no-img" data-i18n-item="threecolors"><div><div class="item-line"><h3 class="item-name">3 Colors (40 ml)</h3><span class="item-price">12 ₾</span></div><p class="item-desc">Vodka, lemon juice, syrup of your choice</p></div></li>
+<li class="item" data-i18n-item="boyarasky"><img src="/images/Boyarasky.webp" alt="Boyarasky (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Boyarasky (40 ml)</h3><span class="item-price">12 ₾</span></div><p class="item-desc">Grenadine syrup, vodka, tabasco</p></div></li>
+<li class="item" data-i18n-item="valentinka"><img src="/images/Valentinka.webp" alt="Valentinka (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Valentinka (40 ml)</h3><span class="item-price">12 ₾</span></div><p class="item-desc">Vodka base, author’s recipe</p></div></li>
+<li class="item no-img" data-i18n-item="tequilaoriginal"><div><div class="item-line"><h3 class="item-name">Tequila original (40 ml)</h3><span class="item-price">13 ₾</span></div><p class="item-desc">Tequila, lemon juice, agave syrup</p></div></li>
+<li class="item no-img" data-i18n-item="t1"><div><div class="item-line"><h3 class="item-name">T №1 (40 ml)</h3><span class="item-price">13 ₾</span></div><p class="item-desc">Tequila, lemon juice, lime syrup</p></div></li>
 <li class="item" data-i18n-item="greenmexican"><img src="/images/Green-mexican.webp" alt="Green mexican (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Green mexican (40 ml)</h3><span class="item-price">15 ₾</span></div><p class="item-desc">Melon liqueur, lemon juice, tequila</p></div></li>
 <li class="item" data-i18n-item="bitterpill"><img src="/images/Bitter-pill.webp" alt="Bitter pill (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Bitter pill (40 ml)</h3><span class="item-price">15 ₾</span></div><p class="item-desc">Mango syrup, red vermouth, vodka</p></div></li>
 <li class="item" data-i18n-item="arabica"><img src="/images/Arabica.webp" alt="Arabica (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Arabica (40 ml)</h3><span class="item-price">15 ₾</span></div><p class="item-desc">Grenadine syrup, coffee liqueur, lemon juice, tequila</p></div></li>
 <li class="item" data-i18n-item="b52"><img src="/images/B-52.webp" alt="B-52 (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">B-52 (40 ml)</h3><span class="item-price">15 ₾</span></div><p class="item-desc">Kahlua liqueur, baileys liqueur, triple sec liqueur</p></div></li>
-<li class="item" data-i18n-item="b53"><img src="/images/B-53.webp" alt="B-53 (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">B-53 (40 ml)</h3><span class="item-price">15 ₾</span></div><p class="item-desc">Kahlua liqueur, baileys liqueur, absinthe 70%</p></div></li>
+<li class="item" data-i18n-item="b53"><img src="/images/B-53.webp" alt="B-53 (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">B-53 (40 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Kahlua liqueur, baileys liqueur, absinthe</p></div></li>
 <li class="item" data-i18n-item="jellyfish"><img src="/images/Jellyfish.webp" alt="Jellyfish (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Jellyfish (40 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Malibu liqueur, triple sec liqueur, baileys liqueur, blue curacao liqueur</p></div></li>
-<li class="item" data-i18n-item="hiroshima"><img src="/images/Hiroshima.webp" alt="Hiroshima (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Hiroshima (40 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Sambuka liqueur, Baileys liqueur, absinthe 70%, grenadine syrup</p></div></li>
-<li class="item" data-i18n-item="kamikadze"><img src="/images/Kamikadze.webp" alt="Kamikadze (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Kamikadze (40 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Author’s shot</p></div></li>
+<li class="item" data-i18n-item="hiroshima"><img src="/images/Hiroshima.webp" alt="Hiroshima (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Hiroshima (40 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Sambuka liqueur, Baileys liqueur, absinthe, grenadine syrup</p></div></li>
+<li class="item" data-i18n-item="kamikadze"><img src="/images/Kamikadze.webp" alt="Kamikadze (40 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Kamikadze (40 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Strong rum base, author’s recipe</p></div></li>
     </ul>
   </div>
 </section><section class="menu-section" id="smoothies" aria-labelledby="h-smoothies">
   <div class="wrap">
     <h2 id="h-smoothies" data-i18n="smoothies">Alcohol Smoothies</h2>
     <ul class="items">
-<li class="item" data-i18n-item="coldseabuckthorn"><img src="/images/Cold-sea-buckthorn.webp" alt="Cold sea buckthorn (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Cold sea buckthorn (150 ml)</h3><span class="item-price">14 ₾</span></div><p class="item-desc">Vodka, sea buckthorn puree, grenadine syrup, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="applecherry"><img src="/images/Apple-cherry.webp" alt="Apple-cherry (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Apple-cherry (150 ml)</h3><span class="item-price">14 ₾</span></div><p class="item-desc">Vodka, cherry puree, apple juice, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="blackmaple"><img src="/images/Black-maple.webp" alt="Black maple (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Black maple (150 ml)</h3><span class="item-price">14 ₾</span></div><p class="item-desc">Vodka, blueberry puree, maple syrup, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="mexicanlime"><img src="/images/Mexican-lime.webp" alt="Mexican lime (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Mexican lime (150 ml)</h3><span class="item-price">19 ₾</span></div><p class="item-desc">Tequila, lime puree, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="icemango"><img src="/images/Ice-mango.webp" alt="Ice mango (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Ice mango (150 ml)</h3><span class="item-price">19 ₾</span></div><p class="item-desc">Tequila, mango puree, lychee syrup, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="cloverclubsmoothies"><img src="/images/Clover-club-smoothies.webp" alt="Clover club smoothies (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Clover club smoothies (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Gin, raspberry puree, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="blueorange"><img src="/images/Blue-orange.webp" alt="Blue orange (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Blue orange (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Gin, lime puree, blue curacao syrup, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="antimojito"><img src="/images/Anti-mojito.webp" alt="Anti mojito (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Anti mojito (150 ml)</h3><span class="item-price">24 ₾</span></div><p class="item-desc">Rum, lime puree, lime-lemon syrup, mint, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="knickerbockersmoothie"><img src="/images/Knickerbocker-smoothie.webp" alt="Knickerbocker smoothie (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Knickerbocker smoothie (150 ml)</h3><span class="item-price">24 ₾</span></div><p class="item-desc">Rum, raspberry puree, orange syrup, lemon juice, ice</p></div></li>
+<li class="item" data-i18n-item="coldseabuckthorn"><img src="/images/Cold-sea-buckthorn.webp" alt="Cold sea buckthorn (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Cold sea buckthorn (150 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Vodka, sea buckthorn puree, grenadine syrup, lemon juice, ice</p></div></li>
+<li class="item" data-i18n-item="applecherry"><img src="/images/Apple-cherry.webp" alt="Apple-cherry (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Apple-cherry (150 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Vodka, cherry puree, apple juice, lemon juice, ice</p></div></li>
+<li class="item" data-i18n-item="mexicanlime"><img src="/images/Mexican-lime.webp" alt="Mexican lime (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Mexican lime (150 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Tequila, lime puree, lemon juice, ice</p></div></li>
+<li class="item" data-i18n-item="icemango"><img src="/images/Ice-mango.webp" alt="Ice mango (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Ice mango (150 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Tequila, mango puree, lychee syrup, lemon juice, ice</p></div></li>
+<li class="item" data-i18n-item="blueorange"><img src="/images/Blue-orange.webp" alt="Blue orange (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Blue orange (150 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Gin, lime puree, blue curacao syrup, lemon juice, ice</p></div></li>
+    </ul>
+  </div>
+</section><section class="menu-section" id="nonalcohol" aria-labelledby="h-nonalcohol">
+  <div class="wrap">
+    <h2 id="h-nonalcohol" data-i18n="nonalcohol">Non-alcoholic Cocktails</h2>
+    <ul class="items">
+<li class="item no-img" data-i18n-item="sangrita"><div><div class="item-line"><h3 class="item-name">Sangrita (300 ml)</h3><span class="item-price">10 ₾</span></div><p class="item-desc">Tomato juice, orange juice, lemon juice, spices</p></div></li>
+<li class="item no-img" data-i18n-item="lemonade"><div><div class="item-line"><h3 class="item-name">Lemonade (300 ml)</h3><span class="item-price">10 ₾</span></div><p class="item-desc">Soda water, seasonal fruits</p></div></li>
+<li class="item no-img" data-i18n-item="milkshake"><div><div class="item-line"><h3 class="item-name">Milkshake (300 ml)</h3><span class="item-price">15 ₾</span></div><p class="item-desc">Milk, cream, syrup, ice</p></div></li>
+    </ul>
+  </div>
+</section><section class="menu-section" id="beercocktails" aria-labelledby="h-beercocktails">
+  <div class="wrap">
+    <h2 id="h-beercocktails" data-i18n="beercocktails">Beer Cocktails</h2>
+    <ul class="items">
+<li class="item no-img" data-i18n-item="pizduza"><div><div class="item-line"><h3 class="item-name">Piz@duza (400 ml)</h3><span class="item-price">7 ₾</span></div><p class="item-desc">Beer, lemon</p></div></li>
+<li class="item no-img" data-i18n-item="applebrass"><div><div class="item-line"><h3 class="item-name">Apple brass (400 ml)</h3><span class="item-price">10 ₾</span></div><p class="item-desc">Beer, lemon juice, apple juice, ice</p></div></li>
+<li class="item no-img" data-i18n-item="michelada"><div><div class="item-line"><h3 class="item-name">Michelada (400 ml)</h3><span class="item-price">12 ₾</span></div><p class="item-desc">Beer, tomato juice, lemon juice, spices, ice</p></div></li>
+<li class="item no-img" data-i18n-item="beeralmond"><div><div class="item-line"><h3 class="item-name">Beer almond (400 ml)</h3><span class="item-price">15 ₾</span></div><p class="item-desc">Beer, lemon juice, cognac, almond syrup, ice</p></div></li>
+<li class="item no-img" data-i18n-item="gingermool"><div><div class="item-line"><h3 class="item-name">Ginger mool (400 ml)</h3><span class="item-price">25 ₾</span></div><p class="item-desc">Beer, lemon juice, whiskey, ginger syrup, honey syrup, ice</p></div></li>
     </ul>
   </div>
 </section><section class="menu-section" id="cocktails" aria-labelledby="h-cocktails">
   <div class="wrap">
     <h2 id="h-cocktails" data-i18n="cocktails">Alcohol Cocktails</h2>
     <ul class="items">
-<li class="item" data-i18n-item="bluelagoon"><img src="/images/Blue-lagoon.webp" alt="Blue lagoon (200 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Blue lagoon (200 ml)</h3><span class="item-price">18 ₾</span></div><p class="item-desc">Vodka, blue curacao liqueur, sprite, ice</p></div></li>
-<li class="item" data-i18n-item="whiterussian"><img src="/images/White-russian.webp" alt="White russian (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">White russian (150 ml)</h3><span class="item-price">19 ₾</span></div><p class="item-desc">Vodka, Kahlua liqueur, cream, ice</p></div></li>
+<li class="item no-img" data-i18n-item="caipiroska"><div><div class="item-line"><h3 class="item-name">Caipiroska (100 ml)</h3><span class="item-price">10 ₾</span></div><p class="item-desc">Vodka, lime, sugar syrup, ice</p></div></li>
+<li class="item" data-i18n-item="tequilaboom"><img src="/images/Tequila-boom.webp" alt="Tequila boom (80 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Tequila boom (80 ml)</h3><span class="item-price">15 ₾</span></div><p class="item-desc">Tequila, bitter lemon</p></div></li>
+<li class="item no-img" data-i18n-item="caipirinha"><div><div class="item-line"><h3 class="item-name">Caipirinha (100 ml)</h3><span class="item-price">15 ₾</span></div><p class="item-desc">Cachaca, lime, sugar syrup, ice</p></div></li>
+<li class="item" data-i18n-item="bluelagoon"><img src="/images/Blue-lagoon.webp" alt="Blue lagoon (220 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Blue lagoon (220 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Vodka, blue curacao liqueur, sprite, ice</p></div></li>
+<li class="item no-img" data-i18n-item="tsmargarita"><div><div class="item-line"><h3 class="item-name">T’s margarita (150 ml)</h3><span class="item-price">17 ₾</span></div><p class="item-desc">Tequila, lime juice, agave syrup</p></div></li>
+<li class="item no-img" data-i18n-item="cherrybrandy"><div><div class="item-line"><h3 class="item-name">Cherry brandy (100 ml)</h3><span class="item-price">18 ₾</span></div><p class="item-desc">Cognac, cherry liqueur, vanilla syrup, lemon juice</p></div></li>
+<li class="item" data-i18n-item="whiterussian"><img src="/images/White-russian.webp" alt="White russian (90 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">White russian (90 ml)</h3><span class="item-price">19 ₾</span></div><p class="item-desc">Vodka, Kahlua liqueur, cream, ice</p></div></li>
 <li class="item" data-i18n-item="margarita"><img src="/images/Margarita.webp" alt="Margarita (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Margarita (150 ml)</h3><span class="item-price">19 ₾</span></div><p class="item-desc">Olmeca tequila, triple sec liqueur, sugar syrup, lemon juice</p></div></li>
 <li class="item" data-i18n-item="gintonic"><img src="/images/Gin-tonic.webp" alt="Gin tonic (200 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Gin tonic (200 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Gin, tonic, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="tequilasunrise"><img src="/images/Tequila-sunrise.webp" alt="Tequila sunrise (200 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Tequila sunrise (200 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Olmeca tequila, orange juice, grenadine syrup, ice</p></div></li>
-<li class="item" data-i18n-item="irishcoffee"><img src="/images/Irish-coffee.webp" alt="Irish coffee (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Irish coffee (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Irish whiskey, sugar syrup, coffee, whipped cream</p></div></li>
+<li class="item" data-i18n-item="tequilasunrise"><img src="/images/Tequila-sunrise.webp" alt="Tequila sunrise (220 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Tequila sunrise (220 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Olmeca tequila, orange juice, grenadine syrup, ice</p></div></li>
 <li class="item" data-i18n-item="cloverclub"><img src="/images/Clover-club.webp" alt="Clover club (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Clover club (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Gin, raspberry syrup, lemon juice, egg white</p></div></li>
-<li class="item" data-i18n-item="whiskeysour"><img src="/images/Whiskey-sour.webp" alt="Whiskey sour (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Whiskey sour (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Jameson whiskey, sugar syrup, lemon juice, egg white, angostura, ice</p></div></li>
 <li class="item" data-i18n-item="bloodymary"><img src="/images/Bloody-Mary.webp" alt="Bloody Mary (200 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Bloody Mary (200 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Vodka, tomato juice, soy sauce, tabasco, Worcester, salt, pepper, ice</p></div></li>
 <li class="item" data-i18n-item="cubalibre"><img src="/images/Cuba-libre.webp" alt="Cuba-libre (200 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Cuba-libre (200 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Rum, cola, lemon juice, lemon, ice</p></div></li>
-<li class="item" data-i18n-item="french75"><img src="/images/French-75.webp" alt="French 75 (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">French 75 (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Gin, prosecco, sugar syrup, lemon juice</p></div></li>
-<li class="item" data-i18n-item="negroni"><img src="/images/Negroni.webp" alt="Negroni (100 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Negroni (100 ml)</h3><span class="item-price">21 ₾</span></div><p class="item-desc">Gin, Campari, martini rosso, orange zest</p></div></li>
-<li class="item" data-i18n-item="daiquiri"><img src="/images/Daiquiri.webp" alt="Daiquiri (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Daiquiri (150 ml)</h3><span class="item-price">21 ₾</span></div><p class="item-desc">White rum, sugar syrup, lemon juice, lemon</p></div></li>
-<li class="item" data-i18n-item="aperolspritz"><img src="/images/Aperol-spritz.webp" alt="Aperol spritz (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Aperol spritz (150 ml)</h3><span class="item-price">21 ₾</span></div><p class="item-desc">Aperol, champagne, tonic, orange</p></div></li>
-<li class="item" data-i18n-item="maitai"><img src="/images/Mai-tai.webp" alt="Mai-tai (200 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Mai-tai (200 ml)</h3><span class="item-price">22 ₾</span></div><p class="item-desc">White rum, dark rum, triple sec liqueur, almond syrup, sugar syrup, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="espressomartini"><img src="/images/Espresso-martini.webp" alt="Espresso martini (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Espresso martini (150 ml)</h3><span class="item-price">22 ₾</span></div><p class="item-desc">Vodka, coffee liqueur, coffee, sugar syrup</p></div></li>
-<li class="item" data-i18n-item="sexonthebeach"><img src="/images/Sex-on-the-beach.webp" alt="Sex on the beach (200 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Sex on the beach (200 ml)</h3><span class="item-price">22 ₾</span></div><p class="item-desc">Vodka, peach liqueur, cranberry syrup, pineapple juice, lemon juice, ice</p></div></li>
-<li class="item" data-i18n-item="boulevardier"><img src="/images/Boulevardier.webp" alt="Boulevardier (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Boulevardier (150 ml)</h3><span class="item-price">22 ₾</span></div><p class="item-desc">Whiskey, red vermouth, campari, orange zest, ice</p></div></li>
-<li class="item" data-i18n-item="pinacolada"><img src="/images/Pina-colada.webp" alt="Pina-colada (250 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Pina-colada (250 ml)</h3><span class="item-price">27 ₾</span></div><p class="item-desc">White rum, Malibu liqueur, pineapple juice, coconut syrup, cream, ice</p></div></li>
-<li class="item" data-i18n-item="mojito"><img src="/images/Mojito.webp" alt="Mojito (250 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Mojito (250 ml)</h3><span class="item-price">27 ₾</span></div><p class="item-desc">White rum, sprite, mojito syrup, lemon juice, mint, lemon, ice</p></div></li>
-<li class="item" data-i18n-item="longisland"><img src="/images/Long-island.webp" alt="Long island (250 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Long island (250 ml)</h3><span class="item-price">27 ₾</span></div><p class="item-desc">Vodka, tequila, gin, rum, triple sec liqueur, lemon juice, cola / iced tea, ice</p></div></li>
+<li class="item" data-i18n-item="french75"><img src="/images/French-75.webp" alt="French 75 (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">French 75 (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Gin, sparkling wine, sugar syrup, lemon juice</p></div></li>
+<li class="item" data-i18n-item="negroni"><img src="/images/Negroni.webp" alt="Negroni (90 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Negroni (90 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Gin, Campari, martini rosso, orange zest</p></div></li>
+<li class="item" data-i18n-item="daiquiri"><img src="/images/Daiquiri.webp" alt="Daiquiri (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Daiquiri (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">White rum, sugar syrup, lemon juice, lemon</p></div></li>
+<li class="item" data-i18n-item="aperolspritz"><img src="/images/Aperol-spritz.webp" alt="Aperol spritz (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Aperol spritz (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Aperol, champagne, tonic, orange</p></div></li>
+<li class="item no-img" data-i18n-item="hollywoodmartini"><div><div class="item-line"><h3 class="item-name">Hollywood martini (150 ml)</h3><span class="item-price">20 ₾</span></div><p class="item-desc">Vodka, raspberry liqueur, pineapple juice, lemon juice, ice</p></div></li>
+<li class="item no-img" data-i18n-item="gintoniccucumber"><div><div class="item-line"><h3 class="item-name">Gin tonic &amp; cucumber (200 ml)</h3><span class="item-price">22 ₾</span></div><p class="item-desc">Gin, fresh cucumber juice, tonic, lemon juice, ice</p></div></li>
+<li class="item no-img" data-i18n-item="oldfashioned"><div><div class="item-line"><h3 class="item-name">Old fashioned (70 ml)</h3><span class="item-price">23 ₾</span></div><p class="item-desc">Bourbon, sugar syrup, angostura, ice</p></div></li>
+<li class="item" data-i18n-item="whiskeysour"><img src="/images/Whiskey-sour.webp" alt="Whiskey sour (70 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Whiskey sour (70 ml)</h3><span class="item-price">23 ₾</span></div><p class="item-desc">Jameson whiskey, sugar syrup, lemon juice, egg white, angostura, ice</p></div></li>
+<li class="item" data-i18n-item="maitai"><img src="/images/Mai-tai.webp" alt="Mai-tai (150 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Mai-tai (150 ml)</h3><span class="item-price">23 ₾</span></div><p class="item-desc">White rum, dark rum, triple sec liqueur, almond syrup, sugar syrup, lemon juice, ice</p></div></li>
+<li class="item no-img" data-i18n-item="bittergin"><div><div class="item-line"><h3 class="item-name">Bitter gin (200 ml)</h3><span class="item-price">24 ₾</span></div><p class="item-desc">Gin, bitter lemon, lemon, lemon juice, ice</p></div></li>
+<li class="item no-img" data-i18n-item="gincitrusmix"><div><div class="item-line"><h3 class="item-name">Gin citrus mix (200 ml)</h3><span class="item-price">25 ₾</span></div><p class="item-desc">Gin, tonic, fresh citrus fruit, ice</p></div></li>
+<li class="item no-img" data-i18n-item="cantaritos"><div><div class="item-line"><h3 class="item-name">Cantaritos (200 ml)</h3><span class="item-price">25 ₾</span></div><p class="item-desc">Tequila, soda water, fresh citrus fruit, ice</p></div></li>
+<li class="item" data-i18n-item="boulevardier"><img src="/images/Boulevardier.webp" alt="Boulevardier (90 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Boulevardier (90 ml)</h3><span class="item-price">25 ₾</span></div><p class="item-desc">Whiskey, red vermouth, campari, orange zest, ice</p></div></li>
+<li class="item no-img" data-i18n-item="whiskeyapple"><div><div class="item-line"><h3 class="item-name">Whiskey apple (200 ml)</h3><span class="item-price">25 ₾</span></div><p class="item-desc">Whiskey, apple liqueur, cinnamon syrup, apple juice, ice</p></div></li>
+<li class="item no-img" data-i18n-item="man48"><div><div class="item-line"><h3 class="item-name">Man 48 (200 ml)</h3><span class="item-price">25 ₾</span></div><p class="item-desc">Whiskey base, author’s recipe</p></div></li>
+<li class="item no-img" data-i18n-item="women48"><div><div class="item-line"><h3 class="item-name">Women 48 (200 ml)</h3><span class="item-price">25 ₾</span></div><p class="item-desc">Gin base, author’s recipe</p></div></li>
+<li class="item no-img" data-i18n-item="wunschpunsch"><div><div class="item-line"><h3 class="item-name">Wunsch punsch (200 ml)</h3><span class="item-price">27 ₾</span></div><p class="item-desc">Whiskey, peach syrup, citrus fruit mix, sparkling wine, ice</p></div></li>
+<li class="item" data-i18n-item="pinacolada"><img src="/images/Pina-colada.webp" alt="Pina-colada (300 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Pina-colada (300 ml)</h3><span class="item-price">27 ₾</span></div><p class="item-desc">White rum, Malibu liqueur, pineapple juice, coconut syrup, cream, ice</p></div></li>
+<li class="item" data-i18n-item="longisland"><img src="/images/Long-island.webp" alt="Long island (300 ml)" width="400" height="190" loading="lazy" decoding="async"><div><div class="item-line"><h3 class="item-name">Long island (300 ml)</h3><span class="item-price">27 ₾</span></div><p class="item-desc">Vodka, tequila, gin, rum, triple sec liqueur, lemon juice, cola / iced tea, ice</p></div></li>
+    </ul>
+  </div>
+</section><section class="menu-section" id="wintershots" aria-labelledby="h-wintershots">
+  <div class="wrap">
+    <h2 id="h-wintershots" data-i18n="wintershots">Winter Shots</h2>
+    <ul class="items">
+<li class="item no-img" data-i18n-item="winter1"><div><div class="item-line"><h3 class="item-name">Winter #1 (40 ml)</h3><span class="item-price">13 ₾</span></div><p class="item-desc">Gin base, author’s recipe</p></div></li>
+<li class="item no-img" data-i18n-item="winter2"><div><div class="item-line"><h3 class="item-name">Winter #2 (40 ml)</h3><span class="item-price">13 ₾</span></div><p class="item-desc">Aperitif base, author’s recipe</p></div></li>
+    </ul>
+  </div>
+</section><section class="menu-section" id="wintercocktails" aria-labelledby="h-wintercocktails">
+  <div class="wrap">
+    <h2 id="h-wintercocktails" data-i18n="wintercocktails">Winter Cocktails</h2>
+    <ul class="items">
+<li class="item no-img" data-i18n-item="frenchmandarin"><div><div class="item-line"><h3 class="item-name">French mandarin (150 ml)</h3><span class="item-price">21 ₾</span></div><p class="item-desc">Cointreau base, author’s recipe</p></div></li>
+<li class="item no-img" data-i18n-item="christmasoldfashioned"><div><div class="item-line"><h3 class="item-name">Christmas Old fashioned (70 ml)</h3><span class="item-price">23 ₾</span></div><p class="item-desc">Whiskey base, author’s recipe</p></div></li>
+<li class="item no-img" data-i18n-item="christmassangria"><div><div class="item-line"><h3 class="item-name">Christmas sangria (200 ml)</h3><span class="item-price">25 ₾</span></div><p class="item-desc">Gin base, author’s recipe</p></div></li>
     </ul>
   </div>
 </section>
@@ -152,7 +203,7 @@
   <a href="tel:+995599549807"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span data-i18n="call">Call</span></a>
   <a href="https://t.me/BAR48_Batumi" target="_blank" rel="noopener" aria-label="Telegram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3z"/><path d="m10 13 4.5-4.5"/></svg><span>TG</span></a>
 </nav>
-<script src="/lang.js?v=3efb84ca" defer></script>
+<script src="/lang.js?v=6d42cff7" defer></script>
 <script src="/assets/js/site.js?v=1c606eed" defer></script>
 </body>
 </html>

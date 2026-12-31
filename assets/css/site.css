@@ -720,6 +720,7 @@ a:hover > .arrow, a:focus-visible > .arrow { transform: translateX(3px); }
 .page-head { padding-block: 40px 0; }
 .page-head h1 { font-size: clamp(3rem, 13vw, 5rem); line-height: 0.9; }
 .page-head .status { margin-top: 16px; color: var(--text-2); }
+.page-head .service { margin: 8px 0 0; color: var(--text-2); }
 
 .chips {
   position: sticky;
