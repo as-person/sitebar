@@ -898,6 +898,8 @@ a:hover > .arrow, a:focus-visible > .arrow { transform: translateX(3px); }
   padding: 0 18px;
 }
 .dock a:first-child { background: var(--text); color: var(--bg); }
+/* A short hairline keeps the call and Telegram apart */
+.dock a:nth-child(3) { background: linear-gradient(rgb(237 238 242 / 0.4), rgb(237 238 242 / 0.4)) 0 50% / 1px 28px no-repeat; }
 /* On narrow phones the handset icon speaks for itself; its label stays for screen readers */
 @media (max-width: 479px) {
   .dock a { padding: 0 14px; }

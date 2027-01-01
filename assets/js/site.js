@@ -62,12 +62,20 @@
     addEventListener('scroll', update, { passive: true });
   }
 
+  /* Phones hand maps and Telegram links to their apps. Through a new tab, Chrome first grows an empty
+     black tab over the page and leaves it behind, so on touch screens these links open in place. */
+  function setupAppLinks() {
+    if (!matchMedia('(hover: none) and (pointer: coarse)').matches) return;
+    document.querySelectorAll('a[target="_blank"]').forEach(a => a.removeAttribute('target'));
+  }
+
   function init() {
     renderStatus();
     setInterval(renderStatus, 60 * 1000);
     document.addEventListener('languagechange48', renderStatus);
     setupDock();
     setupHeader();
+    setupAppLinks();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
