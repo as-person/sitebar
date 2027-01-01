@@ -196,7 +196,7 @@ A night palette with a muted backbar blue for actions and one bright mark colour
 ## Layout
 A centred column capped at 1320px, gutters 16px (phone), 24px (600px), 48px (1024px). Sections are separated by space (88px on phones, 136-168px on desktop), not by lines.
 
-Home: the backbar photograph fills the first screen, with the wordmark at up to 18rem, the live status, hours, address and Get Directions at its foot. Then four large glasses and the short menu, the deposit band with figures up to 19rem, the motto up to 15rem with two rows of photographs, and Find us as the close with the map.
+Home: the backbar photograph fills the first screen, with the wordmark at up to 18rem, the live status, hours, address and Get Directions at its foot. Then All drinks and All food as two full-width display links in place of a Menu heading (owner, 2027-01-01: a hungry or thirsty guest must find them at once), four large glasses and the short menu, the deposit band with figures up to 19rem, the motto up to 15rem with two rows of photographs, and Find us as the close with the map.
 
 Menu pages open with a very large title and a plain list of section links that wraps. There is no sticky section bar, carousel or sideways scrolling anywhere (owner, 2027-01-01: it felt like an extra element). Menu rows go two columns from 960px. Photos are a masonry of 2 to 5 columns, kept narrow because the originals are about 230px wide.
 
@@ -219,7 +219,7 @@ Nearly square: photographs and the map 6px, thumbnails and buttons 4px, the dock
 Golos 600, sentence case, 4px corners, 52px tall (60px for the hero). The owner rejected blue pills as cheap (2027-01-01).
 - **Primary:** Bone fill with Night Ground text, white on hover. The only bright surface in view: Get Directions, and Join Telegram in the deposit band.
 - **Outline:** transparent with a Hairline Strong border, for Call, Telegram and the header's Get Directions.
-- **Onward link:** All drinks, All food, All photos. No box: larger text, an arrow and a hairline that turns Sign Red on hover.
+- **Onward link:** All photos, and the link between the two menus. No box: larger text, an arrow and a hairline that turns Sign Red on hover.
 Focus is a 2px Bone outline offset 3px.
 
 ### Section links
@@ -250,7 +250,7 @@ A floating bar, 12px from the screen edges: Directions in Bone, a handset for Ca
 On load the hero photograph brightens and settles while the wordmark rises. On scroll the photograph recedes and the two photo rows slide past each other (CSS scroll timelines; static where unsupported). Pages cross-fade with view transitions. All of it is off under reduced motion.
 
 ### Photo viewer
-Photos page only (owner, 2027-01-01: menu photos are not clickable). Every photo opens over the whole screen (`assets/js/viewer.js`, a native dialog), growing out of its thumbnail and returning to it. Near-black ground, square-cornered 48px icon buttons, a counter. Touch: swipe to browse, swipe up or down to close, pinch or double-tap to zoom. Mouse: click or wheel to zoom. Small originals are enlarged at most 2.2 times.
+The Photos page and the two photo rows on the home page (owner, 2027-01-01: drink and food photos are not clickable). Every photo opens over the whole screen (`assets/js/viewer.js`, a native dialog), growing out of its thumbnail and returning to it. Near-black ground, square-cornered 48px icon buttons, a counter. Touch: swipe to browse, swipe up or down to close, pinch or double-tap to zoom. Mouse: click or wheel to zoom. Small originals are enlarged at most 2.2 times.
 
 ### Telegram
 Telegram stands next to Get Directions everywhere (owner, 2027-01-01: a very important button): outlined in the hero, the header (760px and up) and the Visit section, and by name in the phone dock. The paper plane belongs to Telegram only; directions use a map pin.

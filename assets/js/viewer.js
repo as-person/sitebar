@@ -1,4 +1,4 @@
-/* Bar 48: photo viewer of the Photos page. A photo opens over the whole screen.
+/* Bar 48: photo viewer of the Photos page and of the two photo rows on the home page. A photo opens over the whole screen.
    Touch: swipe sideways to browse, up or down to close, pinch or double-tap to zoom, drag to move a zoomed photo.
    Mouse: click or wheel to zoom, drag to move, arrows on the sides. Keys: left, right, Esc.
    Needs lang.js. */
@@ -29,7 +29,7 @@
 
   function init() {
     if (!window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) return;
-    const photos = [...document.querySelectorAll('.gallery img')];
+    const photos = [...document.querySelectorAll('.gallery img, .drift img')];
     if (!photos.length) return;
 
     const viewer = build();
@@ -47,6 +47,8 @@
       button.type = 'button';
       button.className = 'shot';
       button.setAttribute('aria-haspopup', 'dialog');
+      // The rows on the home page run off the screen: one Tab stop, and the arrows lead to the rest.
+      if (i && thumb.closest('.drift')) button.tabIndex = -1;
       thumb.replaceWith(button);
       button.append(thumb);
       button.addEventListener('click', () => open(i));

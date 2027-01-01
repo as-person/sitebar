@@ -289,7 +289,7 @@ p { margin: 0; text-wrap: pretty; }
 .btn-primary:active, .btn-inverse:active { background: #cfd2da; border-color: #cfd2da; }
 
 /* The way further in: words and an arrow, no box */
-.group .btn, .bar-text .btn, .menu-note .btn {
+.bar-text .btn, .menu-note .btn {
   justify-content: flex-start;
   padding: 0;
   border: 0;
@@ -299,7 +299,7 @@ p { margin: 0; text-wrap: pretty; }
   font-size: 1.25rem;
   transition: background-size 0.35s var(--ease-out);
 }
-.group .btn:hover, .bar-text .btn:hover, .menu-note .btn:hover { background-size: 100% 2px, 100% 1px; }
+.bar-text .btn:hover, .menu-note .btn:hover { background-size: 100% 2px, 100% 1px; }
 
 .btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
 
@@ -353,13 +353,14 @@ p { margin: 0; text-wrap: pretty; }
   letter-spacing: 0.01em;
 }
 
+/* Phones: a shorter photo, so the way into the menu shows on the first screen */
+@media (max-width: 599px) { .hero { min-height: calc(100svh - 200px); } .hero-text { padding-block: 120px 20px; gap: 16px; } }
 .hero-side { display: grid; gap: 16px; justify-items: start; }
 .hero-lead { font-size: 1.125rem; line-height: 1.5; max-width: 30em; }
 .hero-actions { width: 100%; margin-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
-@media (max-width: 599px) { .hero-actions { column-gap: 12px; } .hero-actions .btn { flex: 1 1 auto; padding-inline: 16px; } }
+@media (max-width: 599px) { .hero-actions { column-gap: 8px; } .hero-actions .btn { flex: 1 1 auto; min-height: 56px; padding-inline: 10px; gap: 8px; font-size: 1.0625rem; } }
 .hero-street { font-weight: 600; font-size: 1.125rem; padding-block: 8px; }
 
-@media (max-width: 599px) { .hero-actions .btn { width: 100%; } }
 @media (min-width: 900px) {
   .hero-text {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
@@ -378,22 +379,40 @@ p { margin: 0; text-wrap: pretty; }
 
 /* ---------- Shared headings ---------- */
 
-.pour h2, .visit h2, .band h2 { font-size: clamp(2.75rem, 6vw, 4.75rem); line-height: 0.92; }
-
-.head-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  gap: 12px 32px;
-}
-.head-row p { color: var(--text-2); font-size: 1.125rem; }
+.visit h2, .band h2 { font-size: clamp(2.75rem, 6vw, 4.75rem); line-height: 0.92; }
 
 .t-label { font-size: 0.9375rem; color: var(--text-2); }
 
 /* ---------- Home: the row of glasses ---------- */
 
-.pour { padding-block: 88px 104px; }
-@media (min-width: 900px) { .pour { padding-block: 136px 160px; } }
+.pour { padding-block: 8px 104px; }
+
+/* The two ways into the menu come first: someone thirsty or hungry does not search for them */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.menu-doors { display: grid; }
+.menu-doors a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 84px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.75rem, 6vw, 4.75rem);
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+  background: linear-gradient(var(--red), var(--red)) 0 100% / 0 2px no-repeat,
+              linear-gradient(var(--line-strong), var(--line-strong)) 0 100% / 100% 1px no-repeat;
+  transition: background-size 0.35s var(--ease-out);
+}
+.menu-doors a:hover, .menu-doors a:focus-visible { background-size: 100% 2px, 100% 1px; }
+.menu-doors .icon { width: 0.75em; height: 0.75em; }
+.menu-doors a:lang(ka) { font-size: clamp(2rem, 4.4vw, 3.5rem); }
+@media (min-width: 700px) { .menu-doors a:lang(ka) { font-size: clamp(1.625rem, 3.4vw, 3.5rem); } }
+@media (min-width: 700px) { .menu-doors { grid-template-columns: 1fr 1fr; column-gap: 32px; } .menu-doors a { min-height: 112px; } }
+@media (min-width: 900px) { .menu-doors { column-gap: 72px; } }
+@media (min-width: 900px) { .pour { padding-block: 72px 160px; } }
 
 .glasses {
   list-style: none;
@@ -417,7 +436,6 @@ p { margin: 0; text-wrap: pretty; }
 
 .groups { display: grid; gap: 56px; margin-top: 72px; }
 @media (min-width: 900px) { .groups { grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 112px; } }
-.group .btn { margin-top: 28px; }
 
 /* ---------- Home: beer deposit, the one brand band ---------- */
 
@@ -540,6 +558,12 @@ p { margin: 0; text-wrap: pretty; }
 @media (max-width: 599px) { .visit .btn-row .btn { flex: 1 1 140px; } .visit .btn-row .btn-primary { flex-basis: 100%; } }
 .visit-reviews { margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; }
 .visit-reviews a { min-height: 44px; display: inline-flex; align-items: center; background-position-y: calc(100% - 9px) !important; }
+/* Phones: the request on its own line, the two maps side by side under it */
+@media (max-width: 599px) {
+  .visit-reviews { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .visit-reviews .t-label { grid-column: 1 / -1; }
+  .visit-reviews a { min-height: 52px; justify-content: center; padding-inline: 8px; border: 1px solid var(--line-strong); border-radius: 4px; background: none; font-weight: 600; text-align: center; }
+}
 
 .map {
   position: relative;
@@ -741,6 +765,7 @@ a:hover > .arrow, a:focus-visible > .arrow { transform: translateX(3px); }
   cursor: zoom-in;
   -webkit-tap-highlight-color: transparent;
 }
+.drift .shot { width: auto; flex: none; }
 .shot img { transition: filter 0.2s ease-out; }
 @media (hover: hover) { .shot:hover img { filter: brightness(1.18); } }
 .shot:focus-visible { outline-offset: -4px; }
@@ -891,7 +916,7 @@ html { scrollbar-color: #2a2e38 var(--bg); scrollbar-width: thin; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .hero[data-enter] .hero-photo img, .hero[data-enter] .h1-name { animation: none; }
-  .dock, .draw, .arrow, .nav a::after, .btn, .shot img, .viewer-foot, .viewer-btn { transition: none; }
+  .dock, .draw, .arrow, .nav a::after, .btn, .menu-doors a, .shot img, .viewer-foot, .viewer-btn { transition: none; }
   a:hover > .arrow { transform: none; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
