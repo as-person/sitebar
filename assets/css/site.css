@@ -389,8 +389,7 @@ p { margin: 0; text-wrap: pretty; }
 
 /* The two ways into the menu come first: someone thirsty or hungry does not search for them */
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.menu-doors { display: grid; }
-.menu-doors a {
+.menu-door a {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -406,12 +405,12 @@ p { margin: 0; text-wrap: pretty; }
               linear-gradient(var(--line-strong), var(--line-strong)) 0 100% / 100% 1px no-repeat;
   transition: background-size 0.35s var(--ease-out);
 }
-.menu-doors a:hover, .menu-doors a:focus-visible { background-size: 100% 2px, 100% 1px; }
-.menu-doors .icon { width: 0.75em; height: 0.75em; }
-.menu-doors a:lang(ka) { font-size: clamp(2rem, 4.4vw, 3.5rem); }
-@media (min-width: 700px) { .menu-doors a:lang(ka) { font-size: clamp(1.625rem, 3.4vw, 3.5rem); } }
-@media (min-width: 700px) { .menu-doors { grid-template-columns: 1fr 1fr; column-gap: 32px; } .menu-doors a { min-height: 112px; } }
-@media (min-width: 900px) { .menu-doors { column-gap: 72px; } }
+.menu-door a:hover, .menu-door a:focus-visible { background-size: 100% 2px, 100% 1px; }
+.menu-door .icon { width: 0.75em; height: 0.75em; }
+.menu-door a:lang(ka) { font-size: clamp(2rem, 4.4vw, 3.5rem); }
+@media (min-width: 700px) { .menu-door a { min-height: 112px; } }
+.rows + .menu-door { margin-top: 56px; }
+@media (min-width: 900px) { .rows + .menu-door { margin-top: 112px; } }
 @media (min-width: 900px) { .pour { padding-block: 72px 160px; } }
 
 .glasses {
@@ -434,8 +433,12 @@ p { margin: 0; text-wrap: pretty; }
 .glass .item-price { font-size: 1.625rem; }
 @media (min-width: 900px) { .glass .item-name { font-size: 1.1875rem; } }
 
-.groups { display: grid; gap: 56px; margin-top: 72px; }
-@media (min-width: 900px) { .groups { grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 112px; } }
+.pour .rows { margin: 40px auto 0; padding-inline: var(--gutter); }
+.pour .menu-door + .rows { margin-top: 24px; }
+@media (min-width: 900px) {
+  .pour .rows { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 72px; margin-top: 88px; }
+  .pour .menu-door + .rows { margin-top: 32px; }
+}
 
 /* ---------- Home: beer deposit, the one brand band ---------- */
 
@@ -916,7 +919,7 @@ html { scrollbar-color: #2a2e38 var(--bg); scrollbar-width: thin; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .hero[data-enter] .hero-photo img, .hero[data-enter] .h1-name { animation: none; }
-  .dock, .draw, .arrow, .nav a::after, .btn, .menu-doors a, .shot img, .viewer-foot, .viewer-btn { transition: none; }
+  .dock, .draw, .arrow, .nav a::after, .btn, .menu-door a, .shot img, .viewer-foot, .viewer-btn { transition: none; }
   a:hover > .arrow { transform: none; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }

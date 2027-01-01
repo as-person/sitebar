@@ -196,7 +196,7 @@ A night palette with a muted backbar blue for actions and one bright mark colour
 ## Layout
 A centred column capped at 1320px, gutters 16px (phone), 24px (600px), 48px (1024px). Sections are separated by space (88px on phones, 136-168px on desktop), not by lines.
 
-Home: the backbar photograph fills the first screen, with the wordmark at up to 18rem, the live status, hours, address and Get Directions at its foot. Then All drinks and All food as two full-width display links in place of a Menu heading (owner, 2027-01-01: a hungry or thirsty guest must find them at once), four large glasses and the short menu, the deposit band with figures up to 19rem, the motto up to 15rem with two rows of photographs, and Find us as the close with the map.
+Home: the backbar photograph fills the first screen, with the wordmark at up to 18rem, the live status, hours, address and Get Directions at its foot. Then the menu, with full-width display links in place of a Menu heading: All drinks, four large glasses and four drinks; All food, then four dishes (owner, 2027-01-01: a hungry or thirsty guest must find them at once), the deposit band with figures up to 19rem, the motto up to 15rem with two rows of photographs, and Find us as the close with the map.
 
 Menu pages open with a very large title and a plain list of section links that wraps. There is no sticky section bar, carousel or sideways scrolling anywhere (owner, 2027-01-01: it felt like an extra element). Menu rows go two columns from 960px. Photos are a masonry of 2 to 5 columns, kept narrow because the originals are about 230px wide.
 
