@@ -26,3 +26,7 @@ FIRST VIEWPORT: Mobile, 390 wide: a 56px sticky header (text wordmark "BAR 48" w
 FORM: category standard (canon), chosen on the decision page (not from my ordered list); seed:5b793998ab7a952c. Signature interaction: the live open/closed status by Batumi time (Asia/Tbilisi), shown in the hero and the header. Motion: one entrance on the hero (the photo settles from 1.04 scale, the text fades up), plus an instant switch under reduced motion.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+
+## Modernisation, 2027-01-01
+
+The owner likes the bar's style and colours but found the site dated. World kept (black, backbar blue, sign red, Fira Sans Extra Condensed and Golos Text); the composition above is superseded: full-screen backbar photo with an oversized wordmark, glasses standing on the page without boxes, giant deposit figures and motto, photo rows that slide on scroll, Find us as the close. Owner's correction the same day: no sideways scrolling of the menu and no sticky section bar. Current system: DESIGN.md. Reviewed in the build thread, not by a separate reviewer.

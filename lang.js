@@ -447,6 +447,8 @@ const translations = {
 /* Interface strings added with the 2026 redesign. KA/RU need a check by a native speaker. */
 const uiStrings = {
   en: {
+    motto: `“Feeling down? Have a drink!”`,
+    greatText: `Great drinks and a rock-bar atmosphere await you here every night. Enjoy the moment and pleasant company!`,
     tagline: `Rock bar in Batumi`,
     openNow: `Open now`,
     untilClose: `until 06:00`,
@@ -460,6 +462,9 @@ const uiStrings = {
     notFound: `Page not found`,
     skip: `Skip to content`,
     langLabel: `Language`,
+    close: `Close`,
+    prevPhoto: `Previous photo`,
+    nextPhoto: `Next photo`,
     yandex: `Yandex Maps`,
     openShort: `Open`,
     openMaps: `Open in Google Maps`,
@@ -482,6 +487,8 @@ const uiStrings = {
     reviews: `Reviews`
   },
   ka: {
+    motto: `„გულს ნუ სწუხარ? დალიე!“`,
+    greatText: `შესანიშნავი სასმელები და როკ-ბარის ატმოსფერო გელით ყოველ ღამე. დატკბი წამით და სასიამოვნო გარემოთი!`,
     tagline: `როკ-ბარი ბათუმში`,
     openNow: `ახლა ღიაა`,
     untilClose: `06:00-მდე`,
@@ -495,6 +502,9 @@ const uiStrings = {
     notFound: `გვერდი ვერ მოიძებნა`,
     skip: `კონტენტზე გადასვლა`,
     langLabel: `ენა`,
+    close: `დახურვა`,
+    prevPhoto: `წინა ფოტო`,
+    nextPhoto: `შემდეგი ფოტო`,
     yandex: `Yandex Maps`,
     openShort: `ღიაა`,
     openMaps: `Google Maps-ში გახსნა`,
@@ -517,6 +527,8 @@ const uiStrings = {
     reviews: `შეფასებები`
   },
   ru: {
+    motto: `«Приуныл? Прибухни!»`,
+    greatText: `Отличные напитки и атмосфера рок-бара ждут вас каждую ночь. Наслаждайся моментом и приятной компанией!`,
     tagline: `Рок-бар в Батуми`,
     openNow: `Сейчас открыто`,
     untilClose: `до 06:00`,
@@ -530,6 +542,9 @@ const uiStrings = {
     notFound: `Страница не найдена`,
     skip: `Перейти к содержанию`,
     langLabel: `Язык`,
+    close: `Закрыть`,
+    prevPhoto: `Предыдущее фото`,
+    nextPhoto: `Следующее фото`,
     yandex: `Яндекс Карты`,
     openShort: `Открыто`,
     openMaps: `Открыть в Google Maps`,
@@ -580,6 +595,12 @@ function parseItem(value) {
   return { name: head, price: '', desc };
 }
 
+/* What the numbered bar photos show (/images/N.webp), for screen readers. English is in the HTML. */
+const photoAlts = {
+  ka: ['ბარი 48-ის შესასვლელი წითელი აბრით „48“', 'ბარის თაროები ლურჯი განათებით', 'უკანა ოთახი ხის მაგიდებით', 'დასაჯდომი ადგილი ლურჯი განათებით', 'სტუმრები ბართან', 'ორი კოქტეილი ბარზე', 'ვარდისფერი კოქტეილი კენკრით', 'ნაქსოვი კატა ლუდის ჭიქასთან', 'ფენოვანი შოტი ბარზე', 'ვისკის ბოთლები თაროზე', 'ღამის სტუმრები ბარში', 'სტუმრები დივანზე', 'წითელი კოქტეილი მარტინის ჭიქაში', 'ლუდის კათხა კედლის მხატვრობის ფონზე', 'ხალხმრავალი ღამე ბარში', 'სტუმრები მთავარ დარბაზში', 'სტუმრები ბართან დგანან', 'მეგობრები მაგიდასთან', 'ჯინ-ტონიკი ლიმონით', 'გრინჩის ფიგურა სანტას კოსტიუმში', 'ბარის კარი წარწერით WELCOME და ჯამბაზის მხატვრობით'],
+  ru: ['Вход в Бар 48 с красной вывеской «48»', 'Полки бара в синей подсветке', 'Дальний зал с деревянными столами', 'Места для гостей с синей подсветкой', 'Гости у барной стойки', 'Два коктейля на стойке', 'Розовый коктейль с ягодами', 'Вязаный кот рядом с бокалом пива', 'Слоистый шот на барной стойке', 'Бутылки виски на полке', 'Ночные гости в баре', 'Гости на диване', 'Красный коктейль в бокале для мартини', 'Кружка пива на фоне росписи на стене', 'Людная ночь в баре', 'Гости в главном зале', 'Гости стоят у стойки', 'Друзья за столом', 'Джин-тоник с лимоном', 'Фигурка Гринча в костюме Санты', 'Дверь бара с вывеской WELCOME под росписью с шутом']
+};
+
 function applyLanguage(lang) {
   if (!LANGS.includes(lang)) lang = 'en';
   document.documentElement.lang = lang;
@@ -603,6 +624,12 @@ function applyLanguage(lang) {
   });
   document.querySelectorAll('[data-i18n-label]').forEach(el => {
     el.setAttribute('aria-label', htmlToText(t(el.dataset.i18nLabel, lang)));
+  });
+  document.querySelectorAll('.gallery img, .drift img').forEach(img => {
+    const n = /\/images\/(\d+)\.webp/.exec(img.getAttribute('src'));
+    if (!n) return;
+    img.dataset.altEn = img.dataset.altEn || img.alt;
+    img.alt = (photoAlts[lang] && photoAlts[lang][n[1] - 1]) || img.dataset.altEn;
   });
   const titleKey = document.documentElement.dataset.titleKey;
   if (titleKey) document.title = htmlToText(t(titleKey, lang));
